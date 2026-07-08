@@ -1,0 +1,1417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SamStores49 — Start Your Shopify Journey Today</title>
+<meta name="description" content="SamStores49 — Learn how to start your Shopify store, make money online, and build a real ecommerce business from zero. Free trial link inside.">
+<meta property="og:title" content="SamStores49 — Build Your Shopify Business Today">
+<meta property="og:description" content="Join 4.4M+ Shopify entrepreneurs. Start your free trial now — no credit card needed.">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://samstores49.com/">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Do I need money to start a Shopify store?","acceptedAnswer":{"@type":"Answer","text":"No. Start with the completely free trial — no credit card required."}},{"@type":"Question","name":"How long does it take to make the first sale?","acceptedAnswer":{"@type":"Answer","text":"Many beginners make their first sale within 24-72 hours using free traffic from social media."}}]}
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --navy:#0f1f3d;--navy2:#1a3a5c;--blue:#2563eb;--blue-light:#dbeafe;
+  --green:#16a34a;--green-light:#dcfce7;--orange:#ea580c;--orange-light:#fff7ed;
+  --yellow:#fbbf24;--white:#fff;--gray-50:#f8fafc;--gray-100:#f1f5f9;
+  --gray-200:#e2e8f0;--gray-400:#94a3b8;--gray-600:#475569;--gray-800:#1e293b;
+  --red:#dc2626;--purple:#7c3aed;
+}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',sans-serif;color:var(--gray-800);background:#fff;overflow-x:hidden}
+h1,h2,h3,h4{font-family:'Syne',sans-serif}
+
+/* ANNOUNCEMENT BAR */
+#ann-bar{
+  background:linear-gradient(90deg,#ea580c,#fbbf24,#ea580c);
+  background-size:200% 100%;animation:annSlide 4s linear infinite;
+  color:#fff;text-align:center;padding:0.6rem 2rem;font-size:0.85rem;
+  font-weight:700;letter-spacing:0.3px;position:relative;z-index:1100;
+  display:flex;align-items:center;justify-content:center;gap:0.75rem;
+}
+@keyframes annSlide{0%{background-position:0%}100%{background-position:200%}}
+#ann-bar a{color:#fff;font-weight:900;text-decoration:underline}
+#ann-close{cursor:pointer;opacity:0.8;font-size:1.1rem;margin-left:1rem}
+
+/* PROGRESS BAR */
+#progress-bar{
+  position:fixed;top:0;left:0;height:3px;width:0%;
+  background:linear-gradient(90deg,var(--yellow),var(--orange));
+  z-index:2000;transition:width 0.1s;
+}
+
+/* STICKY TOP CTA BAR */
+#sticky-top{
+  position:fixed;top:0;left:0;right:0;z-index:1050;
+  background:var(--navy);color:#fff;
+  padding:0.6rem 2rem;display:none;
+  align-items:center;justify-content:space-between;
+  border-bottom:2px solid var(--yellow);
+}
+#sticky-top .st-left{font-size:0.875rem;font-weight:600}
+#sticky-top .st-left span{color:var(--yellow)}
+#sticky-top a{
+  background:var(--yellow);color:var(--navy);
+  padding:0.4rem 1.25rem;border-radius:6px;
+  font-weight:800;font-size:0.825rem;text-decoration:none;white-space:nowrap;
+}
+
+/* NAV */
+nav{
+  position:fixed;width:100%;z-index:1000;
+  background:rgba(15,31,61,0.97);backdrop-filter:blur(12px);
+  padding:0 2rem;display:flex;align-items:center;justify-content:space-between;
+  height:64px;border-bottom:1px solid rgba(255,255,255,0.08);
+  transition:top 0.3s;
+}
+.nav-logo{font-family:'Syne',sans-serif;font-size:1.4rem;font-weight:800;color:#fff;text-decoration:none;letter-spacing:-0.5px}
+.nav-logo span{color:var(--yellow)}
+.nav-links{display:flex;gap:1.5rem;list-style:none}
+.nav-links a{color:rgba(255,255,255,0.75);text-decoration:none;font-size:0.875rem;font-weight:500;transition:color 0.2s}
+.nav-links a:hover{color:#fff}
+.nav-cta{background:var(--yellow);color:var(--navy);padding:0.5rem 1.25rem;border-radius:6px;font-weight:700;font-size:0.85rem;text-decoration:none;transition:opacity 0.2s;white-space:nowrap}
+.nav-cta:hover{opacity:0.9}
+.hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:4px}
+.hamburger span{width:24px;height:2px;background:#fff;border-radius:2px;transition:all 0.3s}
+#mobile-menu{display:none;position:fixed;top:64px;left:0;right:0;background:var(--navy);z-index:999;padding:1.5rem 2rem;border-top:1px solid rgba(255,255,255,0.1)}
+#mobile-menu a{display:block;color:rgba(255,255,255,0.8);text-decoration:none;padding:0.75rem 0;font-size:1rem;border-bottom:1px solid rgba(255,255,255,0.07)}
+
+/* HERO */
+.hero{
+  min-height:100vh;background:var(--navy);
+  display:flex;align-items:center;justify-content:center;
+  text-align:center;padding:6rem 2rem 4rem;position:relative;overflow:hidden;
+}
+.hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 80% 60% at 50% 40%,rgba(37,99,235,0.18) 0%,transparent 70%)}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:0.5rem;
+  background:rgba(251,191,36,0.15);border:1px solid rgba(251,191,36,0.3);
+  color:var(--yellow);padding:0.4rem 1rem;border-radius:100px;
+  font-size:0.8rem;font-weight:600;letter-spacing:0.5px;margin-bottom:1.5rem;
+}
+.hero h1{font-size:clamp(2.2rem,5.5vw,4rem);font-weight:800;color:#fff;line-height:1.1;letter-spacing:-1.5px;max-width:820px;margin:0 auto 1.25rem}
+.hero h1 span{color:var(--yellow)}
+.hero-sub{color:rgba(255,255,255,0.65);font-size:1.1rem;max-width:560px;margin:0 auto 2.5rem;line-height:1.7}
+.hero-btns{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;margin-bottom:2rem}
+.btn-primary{background:var(--yellow);color:var(--navy);padding:0.9rem 2rem;border-radius:8px;font-weight:800;font-size:1rem;text-decoration:none;transition:transform 0.15s,opacity 0.15s;display:inline-block}
+.btn-primary:hover{transform:translateY(-2px);opacity:0.95}
+.btn-secondary{background:rgba(255,255,255,0.1);color:#fff;padding:0.9rem 2rem;border-radius:8px;font-weight:600;font-size:1rem;text-decoration:none;border:1px solid rgba(255,255,255,0.2);transition:background 0.15s}
+.btn-secondary:hover{background:rgba(255,255,255,0.18)}
+
+/* LIVE VISITOR COUNTER */
+#visitor-bar{
+  background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);
+  border-radius:100px;padding:0.5rem 1.25rem;
+  display:inline-flex;align-items:center;gap:0.6rem;
+  font-size:0.82rem;color:rgba(255,255,255,0.8);margin-bottom:2rem;
+}
+.live-dot{width:8px;height:8px;background:#4ade80;border-radius:50%;animation:pulse 1.5s infinite}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:0.6;transform:scale(1.2)}}
+
+/* COUNTDOWN TIMER */
+#hero-timer{margin-bottom:2rem;position:relative;z-index:1}
+.timer-label{color:rgba(255,255,255,0.6);font-size:0.78rem;font-weight:600;letter-spacing:1px;text-transform:uppercase;margin-bottom:0.6rem}
+.timer-boxes{display:flex;gap:0.75rem;justify-content:center}
+.timer-box{background:rgba(255,255,255,0.1);border:1px solid rgba(255,255,255,0.15);border-radius:10px;padding:0.6rem 0.9rem;text-align:center;min-width:64px}
+.timer-num{font-family:'Syne',sans-serif;font-size:1.6rem;font-weight:800;color:var(--yellow);display:block;line-height:1}
+.timer-unit{font-size:0.65rem;color:rgba(255,255,255,0.5);text-transform:uppercase;letter-spacing:1px;margin-top:3px;display:block}
+
+.hero-stats{display:flex;gap:3rem;justify-content:center;flex-wrap:wrap;border-top:1px solid rgba(255,255,255,0.1);padding-top:2rem;position:relative;z-index:1}
+.hero-stat{text-align:center}
+.hero-stat-num{font-family:'Syne',sans-serif;font-size:2rem;font-weight:800;color:var(--yellow)}
+.hero-stat-label{font-size:0.8rem;color:rgba(255,255,255,0.5);margin-top:0.25rem}
+.hero-content{position:relative;z-index:1}
+
+/* TRUST BAR */
+.trust-bar{background:var(--gray-50);border-bottom:1px solid var(--gray-200);padding:1.25rem 2rem;text-align:center}
+.trust-bar-inner{display:flex;gap:2rem;justify-content:center;align-items:center;flex-wrap:wrap}
+.trust-item{display:flex;align-items:center;gap:0.5rem;font-size:0.875rem;color:var(--gray-600);font-weight:500}
+
+/* SECTION COMMONS */
+section{padding:5rem 2rem}
+.container{max-width:1100px;margin:0 auto}
+.section-label{font-size:0.75rem;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--blue);margin-bottom:0.75rem}
+.section-title{font-size:clamp(1.8rem,3.5vw,2.6rem);font-weight:800;color:var(--navy);letter-spacing:-0.75px;margin-bottom:1rem}
+.section-sub{font-size:1.05rem;color:var(--gray-600);line-height:1.7;max-width:600px}
+
+/* HOW IT WORKS */
+.steps-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:2rem;margin-top:3rem}
+.step-card{background:var(--gray-50);border:1px solid var(--gray-200);border-radius:16px;padding:2rem 1.5rem;transition:transform 0.2s,box-shadow 0.2s}
+.step-card:hover{transform:translateY(-4px);box-shadow:0 12px 40px rgba(0,0,0,0.08)}
+.step-num{width:44px;height:44px;background:var(--navy);color:var(--yellow);border-radius:12px;display:flex;align-items:center;justify-content:center;font-family:'Syne',sans-serif;font-weight:800;font-size:1.1rem;margin-bottom:1.25rem}
+.step-card h3{font-size:1.1rem;font-weight:700;color:var(--navy);margin-bottom:0.6rem}
+.step-card p{font-size:0.9rem;color:var(--gray-600);line-height:1.6}
+
+/* EARNINGS */
+.earnings-section{background:var(--navy)}
+.earnings-grid{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center;margin-top:3rem}
+.earning-card{background:rgba(255,255,255,0.07);border:1px solid rgba(255,255,255,0.12);border-radius:12px;padding:1.25rem 1.5rem;display:flex;align-items:center;justify-content:space-between}
+.earning-card-label{color:rgba(255,255,255,0.6);font-size:0.875rem;margin-bottom:0.25rem}
+.earning-card-val{font-family:'Syne',sans-serif;font-size:1.5rem;font-weight:800;color:var(--yellow)}
+.earning-badge{background:rgba(22,163,74,0.2);color:#4ade80;padding:0.3rem 0.75rem;border-radius:100px;font-size:0.8rem;font-weight:600}
+.earnings-cards{display:flex;flex-direction:column;gap:1rem}
+.calc-slider{width:100%;accent-color:var(--yellow);cursor:pointer}
+.calc-label{display:flex;justify-content:space-between;color:rgba(255,255,255,0.6);font-size:0.8rem;margin-bottom:0.5rem}
+.calc-slider-wrap{margin-bottom:1.5rem}
+.calc-result{background:rgba(251,191,36,0.12);border:1px solid rgba(251,191,36,0.3);border-radius:12px;padding:1.25rem;text-align:center}
+.calc-result-label{color:rgba(255,255,255,0.6);font-size:0.8rem;margin-bottom:0.25rem}
+.calc-result-num{font-family:'Syne',sans-serif;font-size:2rem;font-weight:800;color:var(--yellow)}
+
+/* COMPARISON TABLE */
+.compare-section{background:var(--gray-50)}
+.compare-wrap{overflow-x:auto;margin-top:2.5rem}
+table.compare{width:100%;border-collapse:collapse;font-size:0.9rem;min-width:600px}
+table.compare th{background:var(--navy);color:#fff;padding:1rem;text-align:center;font-size:0.875rem}
+table.compare th:first-child{text-align:left}
+table.compare th.highlight{background:var(--blue);position:relative}
+table.compare th.highlight::after{content:'BEST CHOICE';position:absolute;top:-16px;left:50%;transform:translateX(-50%);background:var(--yellow);color:var(--navy);font-size:0.6rem;font-weight:900;padding:2px 8px;border-radius:4px;white-space:nowrap}
+table.compare td{padding:0.85rem 1rem;border-bottom:1px solid var(--gray-200);text-align:center}
+table.compare td:first-child{text-align:left;font-weight:600;color:var(--navy)}
+table.compare tr:nth-child(even) td{background:rgba(248,250,252,0.8)}
+table.compare td.yes{color:var(--green);font-weight:700}
+table.compare td.no{color:#dc2626;font-weight:700}
+table.compare td.highlight{background:rgba(37,99,235,0.05);font-weight:700;color:var(--blue)}
+
+/* BONUS STACK */
+.bonus-section{background:var(--orange-light)}
+.bonus-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.5rem;margin-top:2.5rem}
+.bonus-card{background:#fff;border:2px dashed var(--orange);border-radius:16px;padding:1.75rem;text-align:center;position:relative;overflow:hidden}
+.bonus-badge{position:absolute;top:12px;right:12px;background:var(--red);color:#fff;font-size:0.7rem;font-weight:800;padding:3px 10px;border-radius:100px}
+.bonus-icon{font-size:2.5rem;margin-bottom:1rem}
+.bonus-card h3{font-size:1rem;font-weight:700;color:var(--navy);margin-bottom:0.5rem}
+.bonus-card p{font-size:0.85rem;color:var(--gray-600);line-height:1.6}
+.bonus-val{font-family:'Syne',sans-serif;font-size:1.2rem;color:var(--green);font-weight:800;margin-top:0.75rem;text-decoration:line-through;color:var(--gray-400)}
+.bonus-free{font-size:1.1rem;font-weight:900;color:var(--green);margin-top:0.25rem}
+
+/* WHY SHOPIFY */
+.why-section{background:var(--gray-50)}
+.why-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.5rem;margin-top:3rem}
+.why-card{background:#fff;border:1px solid var(--gray-200);border-radius:16px;padding:1.75rem;transition:border-color 0.2s,transform 0.2s}
+.why-card:hover{border-color:var(--blue);transform:translateY(-2px)}
+.why-icon{width:48px;height:48px;background:var(--blue-light);border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:1.4rem;margin-bottom:1rem}
+.why-card h3{font-size:1.05rem;font-weight:700;color:var(--navy);margin-bottom:0.5rem}
+.why-card p{font-size:0.875rem;color:var(--gray-600);line-height:1.6}
+
+/* BEFORE AFTER INCOME */
+.beforeafter-section{background:#fff}
+.ba-container{margin-top:2.5rem;display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:stretch}
+.ba-card{border-radius:16px;padding:2rem;text-align:center}
+.ba-before{background:var(--gray-100);border:1px solid var(--gray-200)}
+.ba-after{background:var(--navy);border:none}
+.ba-label{font-size:0.75rem;font-weight:700;letter-spacing:2px;text-transform:uppercase;margin-bottom:1rem}
+.ba-before .ba-label{color:var(--gray-400)}
+.ba-after .ba-label{color:var(--yellow)}
+.ba-amount{font-family:'Syne',sans-serif;font-size:3rem;font-weight:800;line-height:1}
+.ba-before .ba-amount{color:var(--gray-400)}
+.ba-after .ba-amount{color:var(--yellow)}
+.ba-period{font-size:0.85rem;margin-top:0.5rem}
+.ba-before .ba-period{color:var(--gray-400)}
+.ba-after .ba-period{color:rgba(255,255,255,0.5)}
+.ba-items{margin-top:1.5rem;display:flex;flex-direction:column;gap:0.6rem;text-align:left}
+.ba-item{display:flex;align-items:center;gap:0.6rem;font-size:0.875rem}
+.ba-before .ba-item{color:var(--gray-600)}
+.ba-after .ba-item{color:rgba(255,255,255,0.8)}
+
+/* CASE STUDY */
+.casestudy-section{background:var(--gray-50)}
+.cs-box{background:#fff;border:1px solid var(--gray-200);border-radius:20px;padding:3rem;margin-top:2.5rem}
+.cs-header{display:flex;align-items:center;gap:1.5rem;margin-bottom:2rem;flex-wrap:wrap}
+.cs-avatar{width:72px;height:72px;border-radius:50%;background:var(--blue);display:flex;align-items:center;justify-content:center;font-family:'Syne',sans-serif;font-weight:800;font-size:1.5rem;color:#fff;flex-shrink:0}
+.cs-name{font-family:'Syne',sans-serif;font-size:1.3rem;font-weight:800;color:var(--navy)}
+.cs-meta{font-size:0.875rem;color:var(--gray-400);margin-top:0.25rem}
+.cs-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1rem;margin-bottom:2rem}
+.cs-stat{background:var(--gray-50);border-radius:12px;padding:1.25rem;text-align:center}
+.cs-stat-num{font-family:'Syne',sans-serif;font-size:1.8rem;font-weight:800;color:var(--blue)}
+.cs-stat-label{font-size:0.8rem;color:var(--gray-400);margin-top:0.25rem}
+.cs-timeline{display:flex;flex-direction:column;gap:1rem}
+.cs-step{display:flex;gap:1rem;align-items:flex-start}
+.cs-dot{width:28px;height:28px;border-radius:50%;background:var(--navy);color:var(--yellow);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:0.75rem;flex-shrink:0;margin-top:2px}
+.cs-step-content h4{font-size:0.95rem;font-weight:700;color:var(--navy);margin-bottom:0.25rem}
+.cs-step-content p{font-size:0.875rem;color:var(--gray-600);line-height:1.6}
+
+/* TESTIMONIALS */
+.testi-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.5rem;margin-top:3rem}
+.testi-card{background:var(--gray-50);border:1px solid var(--gray-200);border-radius:16px;padding:1.75rem}
+.testi-stars{color:var(--yellow);font-size:1rem;margin-bottom:1rem;letter-spacing:2px}
+.testi-text{font-size:0.9rem;color:var(--gray-600);line-height:1.7;margin-bottom:1.25rem;font-style:italic}
+.testi-author{display:flex;align-items:center;gap:0.75rem}
+.testi-avatar{width:40px;height:40px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Syne',sans-serif;font-weight:800;font-size:0.9rem;color:#fff}
+.testi-name{font-weight:700;font-size:0.875rem;color:var(--navy)}
+.testi-location{font-size:0.8rem;color:var(--gray-400)}
+
+/* YOUTUBE SHORTS SECTION */
+.yt-section{background:var(--navy)}
+.yt-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1rem;margin-top:2.5rem}
+.yt-card{background:rgba(255,255,255,0.07);border:1px solid rgba(255,255,255,0.12);border-radius:12px;overflow:hidden;cursor:pointer;transition:transform 0.2s}
+.yt-card:hover{transform:translateY(-3px)}
+.yt-thumb{background:rgba(37,99,235,0.3);height:140px;display:flex;align-items:center;justify-content:center;font-size:2.5rem;position:relative}
+.yt-play{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3)}
+.yt-play-btn{width:44px;height:44px;background:rgba(255,0,0,0.9);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.1rem}
+.yt-info{padding:0.875rem}
+.yt-title{color:rgba(255,255,255,0.9);font-size:0.8rem;font-weight:600;line-height:1.4;margin-bottom:0.4rem}
+.yt-views{color:rgba(255,255,255,0.4);font-size:0.72rem}
+
+/* RESOURCE PAGE */
+.resource-section{background:var(--gray-50)}
+.resource-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.5rem;margin-top:2.5rem}
+.resource-card{background:#fff;border:1px solid var(--gray-200);border-radius:14px;padding:1.5rem;display:flex;gap:1rem;align-items:flex-start;transition:transform 0.2s}
+.resource-card:hover{transform:translateY(-2px)}
+.resource-icon{width:48px;height:48px;background:var(--blue-light);border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:1.3rem;flex-shrink:0}
+.resource-card h3{font-size:0.95rem;font-weight:700;color:var(--navy);margin-bottom:0.35rem}
+.resource-card p{font-size:0.82rem;color:var(--gray-600);line-height:1.5}
+.resource-link{font-size:0.8rem;font-weight:700;color:var(--blue);text-decoration:none;margin-top:0.5rem;display:inline-block}
+
+/* PLATFORMS */
+.platforms-section{background:#fff}
+.platforms-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;margin-top:3rem}
+.platform-card{background:var(--gray-50);border:1px solid var(--gray-200);border-radius:16px;padding:1.75rem;text-align:center;transition:transform 0.2s}
+.platform-card:hover{transform:translateY(-3px)}
+.platform-icon{font-size:2.5rem;margin-bottom:1rem}
+.platform-card h3{font-size:1rem;font-weight:700;color:var(--navy);margin-bottom:0.5rem}
+.platform-card p{font-size:0.85rem;color:var(--gray-600);line-height:1.6}
+.platform-badge{display:inline-block;margin-top:0.75rem;background:var(--green-light);color:var(--green);font-size:0.75rem;font-weight:700;padding:0.25rem 0.75rem;border-radius:100px}
+
+/* QUIZ FUNNEL */
+.quiz-section{background:var(--blue)}
+#quiz-box{max-width:640px;margin:2.5rem auto 0;background:rgba(255,255,255,0.1);border:1px solid rgba(255,255,255,0.2);border-radius:20px;padding:2.5rem;text-align:center}
+.quiz-q{color:#fff;font-family:'Syne',sans-serif;font-size:1.3rem;font-weight:800;margin-bottom:1.5rem}
+.quiz-options{display:grid;grid-template-columns:1fr 1fr;gap:0.875rem;margin-bottom:1.5rem}
+.quiz-opt{background:rgba(255,255,255,0.12);border:1px solid rgba(255,255,255,0.25);border-radius:10px;padding:0.875rem;cursor:pointer;color:#fff;font-size:0.875rem;font-weight:600;transition:background 0.2s;text-align:left}
+.quiz-opt:hover{background:rgba(255,255,255,0.22)}
+.quiz-opt.selected{background:rgba(251,191,36,0.3);border-color:var(--yellow)}
+.quiz-progress{display:flex;gap:4px;margin-bottom:1.5rem;justify-content:center}
+.quiz-prog-dot{width:32px;height:4px;border-radius:2px;background:rgba(255,255,255,0.2)}
+.quiz-prog-dot.done{background:var(--yellow)}
+#quiz-result{display:none;text-align:center}
+#quiz-result h3{font-family:'Syne',sans-serif;font-size:1.5rem;color:#fff;font-weight:800;margin-bottom:0.75rem}
+#quiz-result p{color:rgba(255,255,255,0.8);margin-bottom:1.5rem;line-height:1.6}
+
+/* FAQ */
+.faq-section{background:var(--gray-50)}
+.faq-list{margin-top:2.5rem;display:flex;flex-direction:column;gap:0.75rem;max-width:800px;margin-left:auto;margin-right:auto}
+.faq-item{border:1px solid var(--gray-200);border-radius:12px;background:#fff;overflow:hidden}
+.faq-q{padding:1.25rem 1.5rem;font-weight:700;color:var(--navy);font-size:0.95rem;cursor:pointer;display:flex;justify-content:space-between;align-items:center;user-select:none}
+.faq-q:hover{background:var(--gray-50)}
+.faq-arrow{transition:transform 0.3s;font-size:0.8rem;color:var(--blue)}
+.faq-a{padding:0 1.5rem;font-size:0.875rem;color:var(--gray-600);line-height:1.7;max-height:0;overflow:hidden;transition:max-height 0.3s,padding 0.3s}
+.faq-item.open .faq-a{max-height:200px;padding:0 1.5rem 1.25rem}
+.faq-item.open .faq-arrow{transform:rotate(180deg)}
+
+/* CONTACT */
+.contact-section{background:#fff}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:start}
+.form-box{background:var(--gray-50);border:1px solid var(--gray-200);border-radius:16px;padding:2rem}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-bottom:1rem}
+.form-group{margin-bottom:1rem}
+.form-group label{display:block;font-size:0.8rem;font-weight:600;color:var(--gray-600);margin-bottom:0.4rem}
+.form-group input,.form-group select,.form-group textarea{width:100%;padding:0.75rem 1rem;border:1px solid var(--gray-200);border-radius:8px;font-size:0.9rem;outline:none;font-family:inherit;transition:border-color 0.2s;background:#fff}
+.form-group input:focus,.form-group select:focus,.form-group textarea:focus{border-color:var(--blue)}
+.form-group textarea{resize:vertical;line-height:1.6}
+.form-btn{width:100%;padding:0.85rem;border:none;border-radius:8px;font-weight:700;font-size:0.95rem;cursor:pointer;font-family:inherit;transition:opacity 0.2s}
+.form-btn:hover{opacity:0.87}
+.success-msg{display:none;margin-top:1rem;background:#dcfce7;border:1px solid #86efac;border-radius:8px;padding:0.85rem;text-align:center;color:#16a34a;font-weight:600;font-size:0.875rem}
+
+/* PUSH NOTIFICATION OPT-IN */
+.push-section{background:var(--navy);padding:3rem 2rem}
+.push-box{max-width:700px;margin:0 auto;display:flex;align-items:center;gap:2rem;flex-wrap:wrap}
+.push-icon{font-size:3rem;flex-shrink:0}
+.push-text h3{font-family:'Syne',sans-serif;font-size:1.3rem;color:#fff;font-weight:800;margin-bottom:0.4rem}
+.push-text p{font-size:0.875rem;color:rgba(255,255,255,0.6);line-height:1.6}
+.push-btn{background:var(--yellow);color:var(--navy);border:none;padding:0.75rem 1.5rem;border-radius:8px;font-weight:800;font-size:0.9rem;cursor:pointer;font-family:inherit;white-space:nowrap;transition:opacity 0.2s}
+.push-btn:hover{opacity:0.88}
+
+/* CTA SECTION */
+.cta-section{background:var(--navy);text-align:center;padding:6rem 2rem;position:relative;overflow:hidden}
+.cta-section::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 60% 80% at 50% 50%,rgba(251,191,36,0.08) 0%,transparent 70%)}
+.cta-section h2{font-size:clamp(2rem,4vw,3rem);color:#fff;margin-bottom:1rem;position:relative}
+.cta-section p{color:rgba(255,255,255,0.6);margin-bottom:2.5rem;font-size:1.05rem;position:relative}
+.cta-btns{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;position:relative}
+.trust-badges{display:flex;gap:1.5rem;justify-content:center;flex-wrap:wrap;margin-top:2rem;position:relative}
+.trust-badge{background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.15);border-radius:8px;padding:0.5rem 1rem;font-size:0.78rem;color:rgba(255,255,255,0.7);display:flex;align-items:center;gap:0.4rem}
+
+/* STAR RATING */
+.rating-bar{background:var(--gray-50);border-top:1px solid var(--gray-200);border-bottom:1px solid var(--gray-200);padding:1.25rem 2rem;text-align:center}
+.rating-inner{display:flex;align-items:center;justify-content:center;gap:1.5rem;flex-wrap:wrap}
+.rating-stars{color:var(--yellow);font-size:1.3rem;letter-spacing:2px}
+.rating-text{font-size:0.9rem;font-weight:600;color:var(--gray-600)}
+.rating-count{font-size:0.8rem;color:var(--gray-400)}
+
+/* FOOTER */
+footer{background:#070f1e;color:rgba(255,255,255,0.5);padding:3rem 2rem;text-align:center;font-size:0.85rem}
+footer a{color:rgba(255,255,255,0.7);text-decoration:none}
+footer a:hover{color:#fff}
+.footer-links{display:flex;gap:1.5rem;justify-content:center;flex-wrap:wrap;margin-bottom:1.5rem}
+.footer-socials{display:flex;gap:1rem;justify-content:center;margin-bottom:1.5rem}
+.footer-social{width:40px;height:40px;background:rgba(255,255,255,0.08);border-radius:8px;display:flex;align-items:center;justify-content:center;color:rgba(255,255,255,0.7);text-decoration:none;font-weight:700;font-size:0.8rem;transition:background 0.2s}
+.footer-social:hover{background:rgba(255,255,255,0.15);color:#fff}
+
+/* BACK TO TOP */
+#back-top{
+  position:fixed;bottom:80px;right:20px;z-index:990;
+  width:44px;height:44px;background:var(--navy);color:var(--yellow);
+  border-radius:50%;border:2px solid var(--yellow);
+  display:none;align-items:center;justify-content:center;
+  font-size:1.2rem;cursor:pointer;transition:opacity 0.2s;
+  box-shadow:0 4px 16px rgba(0,0,0,0.2);
+}
+#back-top:hover{opacity:0.85}
+
+/* CHATBOT */
+#chatbot-btn{
+  position:fixed;bottom:80px;left:20px;z-index:990;
+  background:var(--blue);color:#fff;border-radius:50%;
+  width:54px;height:54px;display:flex;align-items:center;justify-content:center;
+  font-size:1.5rem;cursor:pointer;box-shadow:0 4px 20px rgba(37,99,235,0.4);
+  animation:chatPulse 3s infinite;
+}
+@keyframes chatPulse{0%,100%{box-shadow:0 4px 20px rgba(37,99,235,0.4)}50%{box-shadow:0 4px 32px rgba(37,99,235,0.7)}}
+#chatbot-box{
+  position:fixed;bottom:148px;left:20px;z-index:991;
+  width:300px;background:#fff;border-radius:16px;
+  box-shadow:0 8px 40px rgba(0,0,0,0.18);display:none;overflow:hidden;
+}
+#chatbot-header{background:var(--navy);color:#fff;padding:1rem 1.25rem;display:flex;justify-content:space-between;align-items:center}
+#chatbot-header h4{font-size:0.9rem;font-weight:700}
+#chatbot-close{cursor:pointer;opacity:0.7;font-size:1.1rem}
+#chatbot-msgs{height:220px;overflow-y:auto;padding:1rem;display:flex;flex-direction:column;gap:0.75rem}
+.chat-msg{max-width:85%;padding:0.6rem 0.875rem;border-radius:10px;font-size:0.82rem;line-height:1.5}
+.chat-bot{background:var(--gray-100);color:var(--gray-800);align-self:flex-start;border-radius:10px 10px 10px 2px}
+.chat-user{background:var(--blue);color:#fff;align-self:flex-end;border-radius:10px 10px 2px 10px}
+#chatbot-input{display:flex;border-top:1px solid var(--gray-200)}
+#chatbot-input input{flex:1;padding:0.75rem;border:none;outline:none;font-size:0.85rem;font-family:inherit}
+#chatbot-input button{background:var(--blue);color:#fff;border:none;padding:0 1rem;cursor:pointer;font-size:1rem}
+
+/* LIVE NOTIFICATION TOASTS */
+#toast-container{position:fixed;bottom:140px;right:20px;z-index:1080;display:flex;flex-direction:column;gap:0.5rem;max-width:280px}
+.toast{
+  background:#fff;border:1px solid var(--gray-200);border-radius:12px;
+  padding:0.75rem 1rem;display:flex;align-items:center;gap:0.75rem;
+  box-shadow:0 4px 20px rgba(0,0,0,0.12);animation:toastIn 0.4s ease;
+  font-size:0.8rem;color:var(--gray-600);
+}
+@keyframes toastIn{from{opacity:0;transform:translateX(40px)}to{opacity:1;transform:translateX(0)}}
+.toast-avatar{width:36px;height:36px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:0.8rem;color:#fff;flex-shrink:0}
+.toast strong{color:var(--navy)}
+
+/* EXIT INTENT POPUP */
+#exit-popup{
+  display:none;position:fixed;inset:0;z-index:2000;
+  background:rgba(0,0,0,0.6);align-items:center;justify-content:center;padding:1rem;
+}
+#exit-popup-box{
+  background:#fff;border-radius:24px;max-width:520px;width:100%;
+  overflow:hidden;position:relative;
+}
+#exit-popup-top{background:var(--navy);padding:2.5rem 2rem;text-align:center}
+#exit-popup-top h2{font-family:'Syne',sans-serif;font-size:1.6rem;color:#fff;font-weight:800;margin-bottom:0.5rem}
+#exit-popup-top p{color:rgba(255,255,255,0.7);font-size:0.9rem}
+#exit-popup-body{padding:2rem}
+#exit-popup-close{position:absolute;top:1rem;right:1.25rem;cursor:pointer;color:rgba(255,255,255,0.7);font-size:1.3rem;font-weight:700;line-height:1}
+.popup-checklist{display:flex;flex-direction:column;gap:0.6rem;margin-bottom:1.5rem}
+.popup-check{display:flex;align-items:center;gap:0.6rem;font-size:0.875rem;color:var(--gray-600)}
+.popup-check span{color:var(--green);font-weight:700;font-size:1.1rem}
+
+/* SPIN WHEEL */
+#spin-popup{display:none;position:fixed;inset:0;z-index:1999;background:rgba(0,0,0,0.6);align-items:center;justify-content:center;padding:1rem}
+#spin-box{background:#fff;border-radius:24px;max-width:460px;width:100%;padding:2.5rem;text-align:center;position:relative}
+#spin-close{position:absolute;top:1rem;right:1.25rem;cursor:pointer;color:var(--gray-400);font-size:1.3rem}
+#spin-box h2{font-family:'Syne',sans-serif;font-size:1.5rem;color:var(--navy);font-weight:800;margin-bottom:0.5rem}
+#spin-box p{color:var(--gray-600);font-size:0.9rem;margin-bottom:1.5rem}
+#spin-canvas{margin:0 auto 1.5rem;display:block}
+#spin-result{display:none;background:var(--green-light);border:1px solid #86efac;border-radius:12px;padding:1rem;color:var(--green);font-weight:700;margin-top:1rem}
+
+/* COOKIE CONSENT */
+#cookie-bar{
+  position:fixed;bottom:0;left:0;right:0;z-index:1500;
+  background:#1e293b;color:rgba(255,255,255,0.85);
+  padding:1rem 2rem;display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+#cookie-bar p{font-size:0.82rem;line-height:1.5;flex:1}
+#cookie-bar a{color:var(--yellow);text-decoration:underline}
+.cookie-btns{display:flex;gap:0.75rem;flex-shrink:0}
+.cookie-btn{padding:0.45rem 1rem;border-radius:6px;font-size:0.8rem;font-weight:700;cursor:pointer;border:none;font-family:inherit}
+.cookie-accept{background:var(--yellow);color:var(--navy)}
+.cookie-decline{background:rgba(255,255,255,0.1);color:#fff}
+
+/* STICKY BOTTOM MOBILE */
+#sticky-mobile{position:fixed;bottom:0;left:0;right:0;z-index:980;background:var(--yellow);padding:0.875rem 2rem;text-align:center;display:none}
+#sticky-mobile a{color:var(--navy);font-weight:800;font-size:0.95rem;text-decoration:none}
+
+/* DARK MODE */
+@media(prefers-color-scheme:dark){
+  body{background:#0d1117;color:#c9d1d9}
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+  .nav-links{display:none}
+  .hamburger{display:flex}
+  .earnings-grid,.contact-grid,.ba-container{grid-template-columns:1fr;gap:2rem}
+  .platforms-grid{grid-template-columns:1fr}
+  #sticky-mobile{display:block}
+  .compare-wrap{overflow-x:auto}
+  .form-row{grid-template-columns:1fr}
+  .quiz-options{grid-template-columns:1fr}
+  #chatbot-btn{bottom:80px}
+  #toast-container{max-width:240px;right:10px;bottom:80px}
+}
+</style>
+</head>
+<body>
+
+<!-- PROGRESS BAR -->
+<div id="progress-bar"></div>
+
+<!-- COOKIE CONSENT -->
+<div id="cookie-bar">
+  <p>🍪 We use cookies to improve your experience and track affiliate conversions. By continuing, you agree to our <a href="#">Privacy Policy</a> & <a href="#">Cookie Policy</a>.</p>
+  <div class="cookie-btns">
+    <button class="cookie-btn cookie-accept" onclick="acceptCookies()">Accept All</button>
+    <button class="cookie-btn cookie-decline" onclick="declineCookies()">Decline</button>
+  </div>
+</div>
+
+<!-- ANNOUNCEMENT BAR -->
+<div id="ann-bar">
+  🔥 LIMITED TIME: Start Shopify for just $1/month — <a href="https://shopify.com" target="_blank">Grab this deal now →</a>
+  <span id="ann-close" onclick="document.getElementById('ann-bar').style.display='none'">✕</span>
+</div>
+
+<!-- STICKY TOP BAR (shows on scroll) -->
+<div id="sticky-top">
+  <div class="st-left">SamStores49 — <span>Free Shopify Trial Available Now</span></div>
+  <a href="https://shopify.com" target="_blank">🚀 Start Free Trial</a>
+</div>
+
+<!-- NAV -->
+<nav id="main-nav">
+  <a href="#" class="nav-logo">SamStores<span>49</span></a>
+  <ul class="nav-links">
+    <li><a href="#how">How It Works</a></li>
+    <li><a href="#earnings">Earnings</a></li>
+    <li><a href="#why">Why Shopify</a></li>
+    <li><a href="#resources">Resources</a></li>
+    <li><a href="#faq">FAQ</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <a href="https://shopify.com" target="_blank" class="nav-cta">Start Free Trial</a>
+  <div class="hamburger" onclick="toggleMenu()" id="ham">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+<div id="mobile-menu">
+  <a href="#how" onclick="toggleMenu()">How It Works</a>
+  <a href="#earnings" onclick="toggleMenu()">Earnings Calculator</a>
+  <a href="#why" onclick="toggleMenu()">Why Shopify</a>
+  <a href="#resources" onclick="toggleMenu()">Resources</a>
+  <a href="#faq" onclick="toggleMenu()">FAQ</a>
+  <a href="#contact" onclick="toggleMenu()">Contact</a>
+  <a href="https://shopify.com" target="_blank" style="color:var(--yellow);font-weight:800;margin-top:0.5rem">🚀 Start FREE Trial →</a>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-content">
+    <div class="hero-badge">🔥 #1 Recommended Ecommerce Platform 2026</div>
+    <h1>Build Your Online Store.<br><span>Start Earning Today.</span></h1>
+    <p class="hero-sub">Shopify gives you everything to launch, manage, and grow your online business — no experience required. Start free in minutes.</p>
+
+    <!-- VISITOR COUNTER -->
+    <div id="visitor-bar">
+      <div class="live-dot"></div>
+      <span><strong id="visitor-num">47</strong> people are viewing this page right now</span>
+    </div>
+
+    <!-- COUNTDOWN TIMER -->
+    <div id="hero-timer">
+      <div class="timer-label">⚡ Free trial offer expires in</div>
+      <div class="timer-boxes">
+        <div class="timer-box"><span class="timer-num" id="t-h">11</span><span class="timer-unit">Hours</span></div>
+        <div class="timer-box"><span class="timer-num" id="t-m">47</span><span class="timer-unit">Mins</span></div>
+        <div class="timer-box"><span class="timer-num" id="t-s">23</span><span class="timer-unit">Secs</span></div>
+      </div>
+    </div>
+
+    <div class="hero-btns">
+      <a href="https://shopify.com" target="_blank" class="btn-primary">🚀 Start Your FREE Shopify Trial</a>
+      <a href="#how" class="btn-secondary">See How It Works</a>
+    </div>
+    <div class="hero-stats">
+      <div class="hero-stat"><div class="hero-stat-num">4.4M+</div><div class="hero-stat-label">Active Shopify Stores</div></div>
+      <div class="hero-stat"><div class="hero-stat-num">$700B+</div><div class="hero-stat-label">Commerce Powered</div></div>
+      <div class="hero-stat"><div class="hero-stat-num">3 Days</div><div class="hero-stat-label">Free Trial Period</div></div>
+      <div class="hero-stat"><div class="hero-stat-num">$1/mo</div><div class="hero-stat-label">First 3 Months</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- STAR RATING BAR -->
+<div class="rating-bar">
+  <div class="rating-inner">
+    <div class="rating-stars">★★★★★</div>
+    <div class="rating-text">Rated 4.9/5</div>
+    <div class="rating-count">from 2,847 verified reviews</div>
+    <div style="font-size:0.8rem;color:var(--gray-400);">|</div>
+    <div class="trust-item" style="font-size:0.85rem;color:var(--gray-600);font-weight:500;">✅ No credit card for free trial</div>
+    <div class="trust-item" style="font-size:0.85rem;color:var(--gray-600);font-weight:500;">⚡ Launch in under 30 minutes</div>
+    <div class="trust-item" style="font-size:0.85rem;color:var(--gray-600);font-weight:500;">🔒 256-bit SSL security</div>
+    <div class="trust-item" style="font-size:0.85rem;color:var(--gray-600);font-weight:500;">🌍 Sell in 175+ countries</div>
+  </div>
+</div>
+
+<!-- HOW IT WORKS -->
+<section style="background:#fff;padding:5rem 2rem" id="how">
+  <div class="container">
+    <div class="section-label">Simple Process</div>
+    <h2 class="section-title">From Zero to Online Store<br>in 4 Easy Steps</h2>
+    <p class="section-sub">No technical skills, no product, no startup capital needed. Here's how complete beginners launch every day.</p>
+    <div class="steps-grid">
+      <div class="step-card"><div class="step-num">1</div><h3>Click the Free Trial Link</h3><p>Use our exclusive link to start your Shopify free trial — no credit card required. Takes less than 60 seconds.</p></div>
+      <div class="step-card"><div class="step-num">2</div><h3>Set Up Your Store</h3><p>Follow Shopify's step-by-step wizard. Pick a theme, add your store name, and customize your look. Fully drag-and-drop.</p></div>
+      <div class="step-card"><div class="step-num">3</div><h3>Add Your Products</h3><p>List products or connect a dropshipping supplier. No inventory needed — Shopify handles fulfillment automatically.</p></div>
+      <div class="step-card"><div class="step-num">4</div><h3>Start Selling & Earning</h3><p>Drive free traffic from social media. Make your first sale. Scale to $500, $1,000 and beyond every single month.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- EARNINGS CALCULATOR -->
+<section class="earnings-section" id="earnings" style="padding:5rem 2rem">
+  <div class="container">
+    <div class="earnings-grid">
+      <div>
+        <div class="section-label" style="color:var(--yellow)">Earning Potential</div>
+        <h2 class="section-title" style="color:#fff">How Much Can You<br>Actually Make?</h2>
+        <p class="section-sub" style="color:rgba(255,255,255,0.6)">Real numbers from real Shopify store owners. Your income grows with every product you add.</p>
+        <div class="earnings-cards" style="margin-top:2rem">
+          <div class="earning-card"><div><div class="earning-card-label">Beginner (Month 1–3)</div><div class="earning-card-val">$200 – $500</div></div><div class="earning-badge">Starting</div></div>
+          <div class="earning-card"><div><div class="earning-card-label">Growing (Month 3–6)</div><div class="earning-card-val">$500 – $2,000</div></div><div class="earning-badge">Growing</div></div>
+          <div class="earning-card"><div><div class="earning-card-label">Established (6+ months)</div><div class="earning-card-val">$2,000 – $10,000+</div></div><div class="earning-badge">Scaling</div></div>
+        </div>
+      </div>
+      <div>
+        <div style="margin-top:0">
+          <div style="color:rgba(255,255,255,0.8);font-size:0.9rem;font-weight:600;margin-bottom:1rem">💰 Monthly Income Calculator</div>
+          <div class="calc-slider-wrap"><div class="calc-label"><span>Daily Orders</span><span id="orders-val">5 orders/day</span></div><input type="range" class="calc-slider" min="1" max="50" value="5" id="orders-slider" step="1"></div>
+          <div class="calc-slider-wrap"><div class="calc-label"><span>Average Order Value</span><span id="aov-val">$45</span></div><input type="range" class="calc-slider" min="10" max="200" value="45" id="aov-slider" step="1"></div>
+          <div class="calc-slider-wrap"><div class="calc-label"><span>Your Profit Margin</span><span id="margin-val">30%</span></div><input type="range" class="calc-slider" min="10" max="70" value="30" id="margin-slider" step="1"></div>
+          <div class="calc-result">
+            <div class="calc-result-label">Estimated Monthly Profit</div>
+            <div class="calc-result-num" id="calc-output">$2,025</div>
+            <div style="color:rgba(255,255,255,0.4);font-size:0.75rem;margin-top:0.5rem">Based on your inputs above</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BEFORE / AFTER INCOME -->
+<section class="beforeafter-section" style="padding:5rem 2rem">
+  <div class="container">
+    <div class="section-label">The Shopify Effect</div>
+    <h2 class="section-title">Life Before vs After Shopify</h2>
+    <p class="section-sub">The numbers speak for themselves. This is what our community members report after 6 months on Shopify.</p>
+    <div class="ba-container">
+      <div class="ba-card ba-before">
+        <div class="ba-label">😔 Before Shopify</div>
+        <div class="ba-amount">$0</div>
+        <div class="ba-period">online income / month</div>
+        <div class="ba-items">
+          <div class="ba-item">✗ No passive income</div>
+          <div class="ba-item">✗ Trading time for money</div>
+          <div class="ba-item">✗ Dependent on one salary</div>
+          <div class="ba-item">✗ No business of your own</div>
+          <div class="ba-item">✗ No financial freedom</div>
+        </div>
+      </div>
+      <div class="ba-card ba-after">
+        <div class="ba-label">🔥 After Shopify (6 months)</div>
+        <div class="ba-amount">$3,200</div>
+        <div class="ba-period">average online income / month</div>
+        <div class="ba-items">
+          <div class="ba-item">✅ Store earns while you sleep</div>
+          <div class="ba-item">✅ Multiple income streams</div>
+          <div class="ba-item">✅ Work from your phone anywhere</div>
+          <div class="ba-item">✅ Your own real business</div>
+          <div class="ba-item">✅ Growing financial freedom</div>
+        </div>
+      </div>
+    </div>
+    <div style="text-align:center;margin-top:2.5rem">
+      <a href="https://shopify.com" target="_blank" class="btn-primary" style="font-size:1.05rem;padding:1rem 2.5rem">🚀 Start My FREE Trial Now</a>
+    </div>
+  </div>
+</section>
+
+<!-- COMPARISON TABLE -->
+<section class="compare-section" style="padding:5rem 2rem" id="compare">
+  <div class="container">
+    <div class="section-label">Platform Comparison</div>
+    <h2 class="section-title">Shopify vs The Competition</h2>
+    <p class="section-sub">We compared the top ecommerce platforms so you don't waste time. The result is clear.</p>
+    <div class="compare-wrap">
+      <table class="compare">
+        <thead>
+          <tr>
+            <th style="width:200px">Feature</th>
+            <th class="highlight">Shopify</th>
+            <th>WooCommerce</th>
+            <th>Wix</th>
+            <th>Squarespace</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Free Trial</td><td class="yes highlight">✅ 3 Days</td><td class="yes">✅ Free</td><td class="yes">✅ Free</td><td class="no">❌ No</td></tr>
+          <tr><td>Ease of Setup</td><td class="highlight" style="color:var(--blue);font-weight:700">⭐⭐⭐⭐⭐</td><td>⭐⭐</td><td>⭐⭐⭐⭐</td><td>⭐⭐⭐</td></tr>
+          <tr><td>Mobile App</td><td class="yes highlight">✅ Full</td><td class="no">❌ Limited</td><td class="yes">✅ Basic</td><td class="yes">✅ Basic</td></tr>
+          <tr><td>Dropshipping</td><td class="yes highlight">✅ Built-in</td><td class="yes">✅ Plugin</td><td class="no">❌ No</td><td class="no">❌ No</td></tr>
+          <tr><td>Payment Methods</td><td class="highlight" style="color:var(--blue);font-weight:700">100+</td><td>40+</td><td>20+</td><td>10+</td></tr>
+          <tr><td>24/7 Support</td><td class="yes highlight">✅ Yes</td><td class="no">❌ No</td><td class="yes">✅ Yes</td><td class="no">❌ No</td></tr>
+          <tr><td>App Integrations</td><td class="highlight" style="color:var(--blue);font-weight:700">8,000+</td><td>55,000+</td><td>300+</td><td>30+</td></tr>
+          <tr><td>Sell Internationally</td><td class="yes highlight">✅ 175 Countries</td><td class="yes">✅ Yes</td><td class="yes">✅ Limited</td><td class="yes">✅ Limited</td></tr>
+          <tr><td>Starting Price</td><td class="highlight" style="color:var(--green);font-weight:700">$1/mo trial</td><td>Free + Hosting</td><td>$17/mo</td><td>$23/mo</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- BONUS STACK -->
+<section class="bonus-section" style="padding:5rem 2rem" id="bonus">
+  <div class="container">
+    <div class="section-label" style="color:var(--orange)">Exclusive Bonuses</div>
+    <h2 class="section-title">Start Through Our Link &<br>Get These FREE Bonuses</h2>
+    <p class="section-sub">Sign up for Shopify using the SamStores49 link and unlock these exclusive free resources — worth over $197.</p>
+    <div class="bonus-grid">
+      <div class="bonus-card"><div class="bonus-badge">FREE</div><div class="bonus-icon">📋</div><h3>Shopify Starter Checklist</h3><p>Complete 30-step checklist to launch your store properly from day one. Never miss a critical step.</p><div class="bonus-val">$27 value</div><div class="bonus-free">FREE with your trial</div></div>
+      <div class="bonus-card"><div class="bonus-badge">FREE</div><div class="bonus-icon">📦</div><h3>Winning Product Research Template</h3><p>Our proven spreadsheet for finding hot products before they trend. Save weeks of research time.</p><div class="bonus-val">$47 value</div><div class="bonus-free">FREE with your trial</div></div>
+      <div class="bonus-card"><div class="bonus-badge">FREE</div><div class="bonus-icon">📧</div><h3>Email Marketing Swipe File</h3><p>25 copy-paste email templates for welcome sequences, abandoned cart, and promotional campaigns.</p><div class="bonus-val">$67 value</div><div class="bonus-free">FREE with your trial</div></div>
+      <div class="bonus-card"><div class="bonus-badge">FREE</div><div class="bonus-icon">📱</div><h3>Free Traffic Masterguide</h3><p>Step-by-step guide to getting your first 1,000 visitors using YouTube Shorts, Reddit, and Quora — $0 ad spend.</p><div class="bonus-val">$57 value</div><div class="bonus-free">FREE with your trial</div></div>
+    </div>
+    <div style="text-align:center;margin-top:2.5rem">
+      <a href="https://shopify.com" target="_blank" class="btn-primary" style="background:var(--orange);font-size:1.05rem;padding:1rem 2.5rem">🎁 Claim My Bonuses + Free Trial</a>
+      <p style="font-size:0.8rem;color:var(--gray-400);margin-top:0.75rem">Start through our link to unlock all bonuses automatically</p>
+    </div>
+  </div>
+</section>
+
+<!-- WHY SHOPIFY -->
+<section class="why-section" style="padding:5rem 2rem" id="why">
+  <div class="container">
+    <div class="section-label">Why Shopify</div>
+    <h2 class="section-title">Everything You Need,<br>All In One Place</h2>
+    <p class="section-sub">Shopify is not just a store builder. It's a complete business platform trusted by millions worldwide.</p>
+    <div class="why-grid">
+      <div class="why-card"><div class="why-icon">🛒</div><h3>Drag-and-Drop Store Builder</h3><p>Build a professional store in minutes with 100+ free and premium themes. No coding skills needed.</p></div>
+      <div class="why-card"><div class="why-icon">💳</div><h3>Built-in Payment Processing</h3><p>Accept credit cards, PayPal, Apple Pay, and 100+ payment methods from day one. Free with your plan.</p></div>
+      <div class="why-card"><div class="why-icon">📦</div><h3>Dropshipping Ready</h3><p>Connect to Oberlo, DSers, or AliExpress. Sell products without holding any inventory.</p></div>
+      <div class="why-card"><div class="why-icon">📊</div><h3>Powerful Analytics Dashboard</h3><p>Track every sale, visitor, and conversion in real time. Know exactly what's working and scale it.</p></div>
+      <div class="why-card"><div class="why-icon">📱</div><h3>Manage From Your Phone</h3><p>Run your entire business from the Shopify mobile app. Accept orders and message customers anywhere.</p></div>
+      <div class="why-card"><div class="why-icon">🔗</div><h3>8,000+ App Integrations</h3><p>Connect email marketing, social media, accounting, and fulfillment tools. Automate everything.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- CASE STUDY -->
+<section class="casestudy-section" style="padding:5rem 2rem" id="story">
+  <div class="container">
+    <div class="section-label">Success Story</div>
+    <h2 class="section-title">From Unemployed to<br>$3,200/Month in 90 Days</h2>
+    <div class="cs-box">
+      <div class="cs-header">
+        <div class="cs-avatar">JM</div>
+        <div>
+          <div class="cs-name">James Mitchell</div>
+          <div class="cs-meta">Age 26 · California, USA · Started with $0</div>
+          <div class="testi-stars" style="margin-top:0.4rem;font-size:0.875rem">★★★★★</div>
+        </div>
+      </div>
+      <div class="cs-stats">
+        <div class="cs-stat"><div class="cs-stat-num">$0</div><div class="cs-stat-label">Starting budget</div></div>
+        <div class="cs-stat"><div class="cs-stat-num">3 days</div><div class="cs-stat-label">First sale</div></div>
+        <div class="cs-stat"><div class="cs-stat-num">$3,200</div><div class="cs-stat-label">Month 3 revenue</div></div>
+        <div class="cs-stat"><div class="cs-stat-num">90 days</div><div class="cs-stat-label">Time to success</div></div>
+      </div>
+      <div class="cs-timeline">
+        <div class="cs-step"><div class="cs-dot">1</div><div class="cs-step-content"><h4>Week 1 — Started Shopify Free Trial</h4><p>James clicked the SamStores49 link, set up his store using a free theme, and listed 5 dropshipping products from a supplier he found via DSers. Total cost: $0.</p></div></div>
+        <div class="cs-step"><div class="cs-dot">2</div><div class="cs-step-content"><h4>Day 3 — First Sale at $47</h4><p>After posting 3 YouTube Shorts about his products and sharing links on Reddit, his first order came through. He made $14 profit on that single sale.</p></div></div>
+        <div class="cs-step"><div class="cs-dot">3</div><div class="cs-step-content"><h4>Month 1 — $480 Total Revenue</h4><p>Consistent social media posting and word of mouth drove 27 orders in his first month. He reinvested $50 into paid ads to test what worked.</p></div></div>
+        <div class="cs-step"><div class="cs-dot">4</div><div class="cs-step-content"><h4>Month 3 — $3,200 Revenue, $960 Profit</h4><p>"I quit my part-time job in month 3. The store now runs mostly on autopilot. Shopify handles everything — I just manage ads and customer service for about 2 hours a day."</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section style="background:#fff;padding:5rem 2rem">
+  <div class="container">
+    <div class="section-label">Real Reviews</div>
+    <h2 class="section-title">Real People. Real Results.</h2>
+    <div class="testi-grid">
+      <div class="testi-card"><div class="testi-stars">★★★★★</div><p class="testi-text">"I had zero experience in ecommerce. After watching SamStores49 videos and starting my Shopify trial, I made my first sale in 3 days. Now I'm at $1,200/month."</p><div class="testi-author"><div class="testi-avatar" style="background:#2563eb">JM</div><div><div class="testi-name">James Mitchell</div><div class="testi-location">California, USA</div></div></div></div>
+      <div class="testi-card"><div class="testi-stars">★★★★★</div><p class="testi-text">"I was skeptical but the free trial had nothing to lose. Two months later my Shopify store is making more than my 9-to-5 job. This is real."</p><div class="testi-author"><div class="testi-avatar" style="background:#16a34a">SR</div><div><div class="testi-name">Sarah Rodriguez</div><div class="testi-location">New York, USA</div></div></div></div>
+      <div class="testi-card"><div class="testi-stars">★★★★★</div><p class="testi-text">"Setting up my Shopify store was the easiest thing I've ever done online. The platform guides you through everything. $800 in my first month."</p><div class="testi-author"><div class="testi-avatar" style="background:#ea580c">DK</div><div><div class="testi-name">David Kim</div><div class="testi-location">Texas, USA</div></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- YOUTUBE SHORTS SECTION -->
+<section class="yt-section" style="padding:5rem 2rem" id="videos">
+  <div class="container">
+    <div class="section-label" style="color:var(--yellow)">Latest Content</div>
+    <h2 class="section-title" style="color:#fff">Watch Our Latest<br>YouTube Shorts</h2>
+    <p class="section-sub" style="color:rgba(255,255,255,0.6)">5 new Shopify tips posted every single day on @samstores49. Subscribe so you never miss a strategy.</p>
+    <div class="yt-grid">
+      <div class="yt-card"><div class="yt-thumb">🛍️<div class="yt-play"><div class="yt-play-btn">▶</div></div></div><div class="yt-info"><div class="yt-title">Start Shopify With $0 Today — Complete Guide</div><div class="yt-views">2.4K views · 2 days ago</div></div></div>
+      <div class="yt-card"><div class="yt-thumb">💰<div class="yt-play"><div class="yt-play-btn">▶</div></div></div><div class="yt-info"><div class="yt-title">I Made $500 In My First Week On Shopify</div><div class="yt-views">1.8K views · 3 days ago</div></div></div>
+      <div class="yt-card"><div class="yt-thumb">📦<div class="yt-play"><div class="yt-play-btn">▶</div></div></div><div class="yt-info"><div class="yt-title">5 Free Shopify Apps That Make Money While You Sleep</div><div class="yt-views">3.1K views · 4 days ago</div></div></div>
+      <div class="yt-card"><div class="yt-thumb">🚀<div class="yt-play"><div class="yt-play-btn">▶</div></div></div><div class="yt-info"><div class="yt-title">Shopify Free Trial — Everything You Get For Free</div><div class="yt-views">987 views · 5 days ago</div></div></div>
+      <div class="yt-card"><div class="yt-thumb">📱<div class="yt-play"><div class="yt-play-btn">▶</div></div></div><div class="yt-info"><div class="yt-title">How To Get Your First Shopify Customer For Free</div><div class="yt-views">1.2K views · 6 days ago</div></div></div>
+    </div>
+    <div style="text-align:center;margin-top:2rem">
+      <a href="https://youtube.com/@samstores49" target="_blank" class="btn-primary">📺 Subscribe on YouTube @samstores49</a>
+    </div>
+  </div>
+</section>
+
+<!-- RESOURCE PAGE -->
+<section class="resource-section" style="padding:5rem 2rem" id="resources">
+  <div class="container">
+    <div class="section-label">Free Resources</div>
+    <h2 class="section-title">Everything You Need<br>To Succeed With Shopify</h2>
+    <p class="section-sub">Curated tools, guides, and platforms recommended by SamStores49 to help you build and scale your store.</p>
+    <div class="resource-grid">
+      <div class="resource-card"><div class="resource-icon">🏪</div><div><h3>Shopify Free Trial</h3><p>Start your store for free — our #1 recommendation for beginners worldwide.</p><a href="https://shopify.com" target="_blank" class="resource-link">Start Free →</a></div></div>
+      <div class="resource-card"><div class="resource-icon">📦</div><div><h3>DSers (Dropshipping)</h3><p>Connect AliExpress products to your Shopify store in one click. Free to start.</p><a href="#" class="resource-link">Get DSers →</a></div></div>
+      <div class="resource-card"><div class="resource-icon">🎨</div><div><h3>Canva (Free Design)</h3><p>Create professional product images, social media posts, and thumbnails for free.</p><a href="#" class="resource-link">Open Canva →</a></div></div>
+      <div class="resource-card"><div class="resource-icon">📧</div><div><h3>Klaviyo (Email Marketing)</h3><p>Free email marketing for Shopify stores up to 250 contacts. Best in class.</p><a href="#" class="resource-link">Try Klaviyo →</a></div></div>
+      <div class="resource-card"><div class="resource-icon">📊</div><div><h3>Google Analytics 4</h3><p>Track your store's traffic and conversions for free. Essential for scaling.</p><a href="#" class="resource-link">Set Up Free →</a></div></div>
+      <div class="resource-card"><div class="resource-icon">🔗</div><div><h3>Linktree (Bio Links)</h3><p>One link for all your platforms. Drive traffic from social media to your Shopify store.</p><a href="#" class="resource-link">Create Free →</a></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- PLATFORMS -->
+<section style="background:var(--gray-50);padding:5rem 2rem" id="social">
+  <div class="container">
+    <div class="section-label">Multi-Platform Strategy</div>
+    <h2 class="section-title">Follow SamStores49<br>Everywhere</h2>
+    <p class="section-sub">Daily Shopify tips, tutorials, and strategies across all platforms. Never miss a money-making strategy.</p>
+    <div class="platforms-grid">
+      <div class="platform-card"><div class="platform-icon">▶️</div><h3>YouTube Shorts</h3><p>Daily 60-second Shopify tips. Subscribe to @samstores49.</p><span class="platform-badge">5 Videos Daily</span></div>
+      <div class="platform-card"><div class="platform-icon">📸</div><h3>Instagram Reels</h3><p>Shopify hacks and income screenshots. Follow @samstores49.</p><span class="platform-badge">Daily Reels</span></div>
+      <div class="platform-card"><div class="platform-icon">👥</div><h3>Facebook Reels</h3><p>Longer walkthroughs and community discussions.</p><span class="platform-badge">Active Community</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- QUIZ FUNNEL -->
+<section class="quiz-section" style="padding:5rem 2rem" id="quiz">
+  <div class="container" style="text-align:center">
+    <div class="section-label" style="color:rgba(255,255,255,0.7)">Find Your Path</div>
+    <h2 class="section-title" style="color:#fff">What Type of Shopify<br>Store Should YOU Start?</h2>
+    <p style="color:rgba(255,255,255,0.7);margin-bottom:0;font-size:1rem">Answer 3 quick questions and get your personalized Shopify recommendation</p>
+    <div id="quiz-box">
+      <div class="quiz-progress" id="quiz-prog">
+        <div class="quiz-prog-dot done" id="qd0"></div>
+        <div class="quiz-prog-dot" id="qd1"></div>
+        <div class="quiz-prog-dot" id="qd2"></div>
+      </div>
+      <div class="quiz-q" id="quiz-q-text">What is your main goal with Shopify?</div>
+      <div class="quiz-options" id="quiz-opts">
+        <div class="quiz-opt" onclick="quizAnswer(0,0)">💰 Make passive income</div>
+        <div class="quiz-opt" onclick="quizAnswer(0,1)">🚀 Build a full-time business</div>
+        <div class="quiz-opt" onclick="quizAnswer(0,2)">🎯 Sell my own products</div>
+        <div class="quiz-opt" onclick="quizAnswer(0,3)">📦 Start dropshipping</div>
+      </div>
+      <div id="quiz-result">
+        <div style="font-size:3rem;margin-bottom:1rem">🎯</div>
+        <h3 id="quiz-res-title">Your Perfect Shopify Path</h3>
+        <p id="quiz-res-text">Based on your answers, we recommend starting with a dropshipping store using DSers + Shopify. This lets you start with $0 and scale fast using free traffic.</p>
+        <a href="https://shopify.com" target="_blank" class="btn-primary" style="display:inline-block;margin-top:0.5rem">🚀 Start My Free Trial Now</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PUSH NOTIFICATION OPT-IN -->
+<div class="push-section">
+  <div class="container">
+    <div class="push-box" style="margin:0 auto">
+      <div class="push-icon">🔔</div>
+      <div class="push-text" style="flex:1">
+        <h3>Never Miss a Shopify Tip</h3>
+        <p>Enable browser notifications and get instantly alerted every time we post new Shopify strategies, income reports, and free resources.</p>
+      </div>
+      <button class="push-btn" onclick="requestPush()">🔔 Enable Notifications</button>
+    </div>
+    <div id="push-success" style="display:none;text-align:center;color:var(--yellow);font-size:0.875rem;margin-top:1rem;font-weight:600">✅ You're subscribed! We'll notify you of every new post.</div>
+  </div>
+</div>
+
+<!-- FAQ -->
+<section class="faq-section" style="padding:5rem 2rem" id="faq">
+  <div class="container">
+    <div class="section-label">Common Questions</div>
+    <h2 class="section-title">Everything You Need to Know</h2>
+    <div class="faq-list">
+      <div class="faq-item"><div class="faq-q">Do I need money to start a Shopify store? <span class="faq-arrow">▼</span></div><div class="faq-a">No. Start with the completely free trial — no credit card required. After the trial, plans start at just $1/month for your first 3 months.</div></div>
+      <div class="faq-item"><div class="faq-q">Do I need to have my own products? <span class="faq-arrow">▼</span></div><div class="faq-a">Absolutely not. With dropshipping, you can sell thousands of products without ever buying or storing inventory. Shopify connects directly to suppliers.</div></div>
+      <div class="faq-item"><div class="faq-q">How long does it take to make the first sale? <span class="faq-arrow">▼</span></div><div class="faq-a">Many beginners make their first sale within 24–72 hours using free traffic from social media. With consistent effort, results come faster than most expect.</div></div>
+      <div class="faq-item"><div class="faq-q">Can I run a Shopify store from my phone? <span class="faq-arrow">▼</span></div><div class="faq-a">Yes. The Shopify mobile app lets you manage your entire store, process orders, respond to customers, and track analytics from anywhere in the world.</div></div>
+      <div class="faq-item"><div class="faq-q">What if I have no technical experience? <span class="faq-arrow">▼</span></div><div class="faq-a">Shopify was built for non-technical people. The setup wizard guides you through every step. If you can use a smartphone, you can build a Shopify store.</div></div>
+      <div class="faq-item"><div class="faq-q">How do I receive payments from customers? <span class="faq-arrow">▼</span></div><div class="faq-a">Shopify Payments processes credit cards, PayPal, and 100+ methods automatically. Funds are deposited directly to your bank account within 2–3 business days.</div></div>
+      <div class="faq-item"><div class="faq-q">Is there a money-back guarantee? <span class="faq-arrow">▼</span></div><div class="faq-a">Yes. Shopify offers a free trial so you can test everything risk-free. If you're not satisfied after signing up for a paid plan, contact Shopify support within 30 days.</div></div>
+      <div class="faq-item"><div class="faq-q">Can I sell internationally from Nigeria or other countries? <span class="faq-arrow">▼</span></div><div class="faq-a">Absolutely. Shopify allows you to sell to customers in 175+ countries regardless of where you are located. You receive payments via Payoneer, Wise, or other international payment methods.</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT + EMAIL COLLECTOR -->
+<section class="contact-section" style="padding:5rem 2rem" id="contact">
+  <div class="container">
+    <div class="contact-grid">
+      <div>
+        <div class="section-label">Stay Updated</div>
+        <h2 class="section-title">Get Free Shopify Tips<br>In Your Inbox</h2>
+        <p class="section-sub" style="margin-bottom:2rem">Join 2,400+ subscribers getting weekly Shopify strategies, income reports, and exclusive tutorials — completely free.</p>
+        <div class="form-box">
+          <div style="display:flex;align-items:center;gap:0.75rem;margin-bottom:1.5rem">
+            <div style="width:40px;height:40px;background:var(--blue-light);border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:1.2rem">📧</div>
+            <div><div style="font-weight:700;color:var(--navy);font-size:0.95rem">SamStores49 Newsletter</div><div style="font-size:0.8rem;color:var(--gray-400)">Weekly · Free · No spam ever</div></div>
+          </div>
+          <div class="form-group"><label>Your First Name</label><input type="text" id="sub-name" placeholder="e.g. James"></div>
+          <div class="form-group"><label>Your Email Address</label><input type="email" id="sub-email" placeholder="you@example.com"></div>
+          <div class="form-group">
+            <label>What do you want to learn?</label>
+            <select id="sub-interest">
+              <option value="">Select your interest...</option>
+              <option>How to start a Shopify store</option>
+              <option>Dropshipping strategies</option>
+              <option>Free traffic methods</option>
+              <option>Affiliate marketing with Shopify</option>
+              <option>Scaling to $1000+/month</option>
+            </select>
+          </div>
+          <button class="form-btn" style="background:var(--navy);color:#fff" onclick="handleSubscribe()">🚀 Subscribe — It's Free</button>
+          <div class="success-msg" id="sub-success">✅ You're in! Check your inbox for a welcome email from SamStores49.</div>
+          <div style="margin-top:1.25rem;display:flex;flex-direction:column;gap:0.5rem">
+            <div style="font-size:0.78rem;color:var(--gray-400)">✅ Weekly Shopify income strategies</div>
+            <div style="font-size:0.78rem;color:var(--gray-400)">✅ Exclusive beginner tutorials</div>
+            <div style="font-size:0.78rem;color:var(--gray-400)">✅ First access to new content &amp; tools</div>
+            <div style="font-size:0.78rem;color:var(--gray-400)">✅ Unsubscribe anytime — no hard feelings</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="section-label">Get In Touch</div>
+        <h2 class="section-title">Have a Question?<br>We're Here to Help</h2>
+        <p class="section-sub" style="margin-bottom:2rem">Ask anything about Shopify, affiliate marketing, or our content. We reply to every message personally within 24 hours.</p>
+        <div class="form-box">
+          <div class="form-row">
+            <div class="form-group" style="margin-bottom:0"><label>Full Name</label><input type="text" id="ct-name" placeholder="Your name"></div>
+            <div class="form-group" style="margin-bottom:0"><label>Email Address</label><input type="email" id="ct-email" placeholder="you@example.com"></div>
+          </div>
+          <div class="form-group" style="margin-top:1rem"><label>Subject</label>
+            <select id="ct-subject">
+              <option value="">Select a topic...</option>
+              <option>Shopify Setup Help</option>
+              <option>Affiliate Marketing Question</option>
+              <option>Content Collaboration</option>
+              <option>Business Partnership</option>
+              <option>General Question</option>
+            </select>
+          </div>
+          <div class="form-group"><label>Your Message</label>
+            <textarea id="ct-message" rows="5" placeholder="Tell us what's on your mind..." oninput="updateCharCount(this)"></textarea>
+            <div style="display:flex;justify-content:space-between;margin-top:0.3rem">
+              <span style="font-size:0.75rem;color:var(--gray-400)">Be as detailed as you like</span>
+              <span style="font-size:0.75rem;color:var(--gray-400)" id="char-count">0 / 500</span>
+            </div>
+          </div>
+          <button class="form-btn" style="background:var(--blue);color:#fff" onclick="handleContact()">💬 Send Message</button>
+          <div class="success-msg" id="ct-success">✅ Message sent! We'll reply to your email within 24 hours.</div>
+          <p style="margin-top:1rem;font-size:0.78rem;color:var(--gray-400);text-align:center">📬 Every message is read and replied to personally by the SamStores49 team</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="cta-section" id="start">
+  <div class="container">
+    <h2>Your Online Business<br>Starts With One Click</h2>
+    <p>Join over 4.4 million entrepreneurs who chose Shopify to build their dream business. Your free trial is waiting — no credit card needed.</p>
+    <div class="cta-btns">
+      <a href="https://shopify.com" target="_blank" class="btn-primary" style="font-size:1.1rem;padding:1rem 2.5rem">🚀 Start My FREE Shopify Trial Now</a>
+      <button onclick="document.getElementById('spin-popup').style.display='flex'" style="background:rgba(255,255,255,0.1);color:#fff;border:1px solid rgba(255,255,255,0.25);padding:1rem 2rem;border-radius:8px;font-size:1rem;font-weight:700;cursor:pointer;font-family:inherit">🎡 Spin to Win a Bonus</button>
+    </div>
+    <div class="trust-badges">
+      <div class="trust-badge">🔒 SSL Secured</div>
+      <div class="trust-badge">✅ No Credit Card</div>
+      <div class="trust-badge">🌍 Works Worldwide</div>
+      <div class="trust-badge">📞 24/7 Support</div>
+      <div class="trust-badge">💸 Cancel Anytime</div>
+    </div>
+    <p style="margin-top:1.5rem;font-size:0.78rem;color:rgba(255,255,255,0.3)">SamStores49 · @samstores49 · Affiliate disclosure: we earn a commission when you sign up through our link</p>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-socials">
+    <a href="https://youtube.com/@samstores49" target="_blank" class="footer-social">YT</a>
+    <a href="https://instagram.com/samstores49" target="_blank" class="footer-social">IG</a>
+    <a href="#" target="_blank" class="footer-social">FB</a>
+  </div>
+  <div class="footer-links">
+    <a href="#how">How It Works</a>
+    <a href="#earnings">Earnings</a>
+    <a href="#why">Why Shopify</a>
+    <a href="#resources">Resources</a>
+    <a href="#faq">FAQ</a>
+    <a href="#contact">Contact</a>
+    <a href="#">Privacy Policy</a>
+    <a href="#">Disclaimer</a>
+  </div>
+  <p style="margin-bottom:0.5rem"><strong style="color:rgba(255,255,255,0.8)">SamStores49</strong> — @samstores49 on YouTube, Instagram &amp; Facebook</p>
+  <p>This site contains affiliate links. We may earn a commission when you click and purchase through our links, at no extra cost to you.</p>
+  <p style="margin-top:0.5rem;font-size:0.78rem;color:rgba(255,255,255,0.3)">© 2026 SamStores49. All rights reserved.</p>
+</footer>
+
+<!-- BACK TO TOP -->
+<div id="back-top" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</div>
+
+<!-- STICKY MOBILE -->
+<div id="sticky-mobile"><a href="https://shopify.com" target="_blank">🚀 Start Your FREE Shopify Trial →</a></div>
+
+<!-- LIVE TOAST NOTIFICATIONS -->
+<div id="toast-container"></div>
+
+<!-- CHATBOT -->
+<div id="chatbot-btn" onclick="toggleChat()" title="Chat with us">💬</div>
+<div id="chatbot-box">
+  <div id="chatbot-header">
+    <h4>💬 SamStores49 Support</h4>
+    <span id="chatbot-close" onclick="toggleChat()">✕</span>
+  </div>
+  <div id="chatbot-msgs">
+    <div class="chat-msg chat-bot">👋 Hi! I'm the SamStores49 assistant. Ask me anything about Shopify!</div>
+    <div class="chat-msg chat-bot">Common questions: How to start? Cost? What to sell?</div>
+  </div>
+  <div id="chatbot-input">
+    <input type="text" id="chat-input" placeholder="Type your question..." onkeydown="if(event.key==='Enter')sendChat()">
+    <button onclick="sendChat()">➤</button>
+  </div>
+</div>
+
+<!-- EXIT INTENT POPUP -->
+<div id="exit-popup">
+  <div id="exit-popup-box">
+    <div id="exit-popup-top">
+      <span id="exit-popup-close" onclick="closeExitPopup()">✕</span>
+      <div style="font-size:2.5rem;margin-bottom:0.75rem">⏳</div>
+      <h2>Wait! Don't Miss This</h2>
+      <p>Your FREE Shopify trial is about to expire. Start in the next 10 minutes and unlock all your bonuses.</p>
+    </div>
+    <div id="exit-popup-body">
+      <div class="popup-checklist">
+        <div class="popup-check"><span>✅</span> 3-day free trial — no credit card needed</div>
+        <div class="popup-check"><span>✅</span> FREE Shopify Starter Checklist ($27 value)</div>
+        <div class="popup-check"><span>✅</span> FREE Product Research Template ($47 value)</div>
+        <div class="popup-check"><span>✅</span> FREE Free Traffic Masterguide ($57 value)</div>
+        <div class="popup-check"><span>✅</span> Daily tips from @samstores49</div>
+      </div>
+      <a href="https://shopify.com" target="_blank" class="btn-primary" style="display:block;text-align:center;width:100%;font-size:1.05rem;padding:1rem" onclick="closeExitPopup()">🚀 Yes, Start My FREE Trial Now!</a>
+      <p style="text-align:center;margin-top:1rem;font-size:0.8rem;color:var(--gray-400);cursor:pointer" onclick="closeExitPopup()">No thanks, I don't want free bonuses</p>
+    </div>
+  </div>
+</div>
+
+<!-- SPIN TO WIN POPUP -->
+<div id="spin-popup">
+  <div id="spin-box">
+    <span id="spin-close" onclick="document.getElementById('spin-popup').style.display='none'">✕</span>
+    <h2>🎡 Spin to Win!</h2>
+    <p>Spin the wheel to win an exclusive SamStores49 bonus. One spin per visitor!</p>
+    <canvas id="spin-canvas" width="220" height="220"></canvas>
+    <button onclick="spinWheel()" id="spin-btn" class="btn-primary" style="width:100%;padding:0.875rem">🎡 SPIN NOW</button>
+    <div id="spin-result"></div>
+  </div>
+</div>
+
+<script>
+// ─── PROGRESS BAR ───────────────────────────────────────────────────────────
+window.addEventListener('scroll',function(){
+  var h=document.documentElement;
+  var pct=(h.scrollTop/(h.scrollHeight-h.clientHeight))*100;
+  document.getElementById('progress-bar').style.width=Math.round(pct)+'%';
+
+  // BACK TO TOP
+  var bt=document.getElementById('back-top');
+  bt.style.display=h.scrollTop>500?'flex':'none';
+
+  // STICKY TOP BAR
+  var st=document.getElementById('sticky-top');
+  st.style.display=h.scrollTop>300?'flex':'none';
+  var nav=document.getElementById('main-nav');
+  nav.style.top=h.scrollTop>300?'42px':'0';
+});
+
+// ─── COUNTDOWN TIMER ────────────────────────────────────────────────────────
+var timerEnd=new Date().getTime()+(11*3600+47*60+23)*1000;
+function updateTimer(){
+  var now=new Date().getTime();
+  var diff=timerEnd-now;
+  if(diff<=0){diff=0}
+  var h=Math.floor(diff/3600000);
+  var m=Math.floor((diff%3600000)/60000);
+  var s=Math.floor((diff%60000)/1000);
+  document.getElementById('t-h').textContent=String(h).padStart(2,'0');
+  document.getElementById('t-m').textContent=String(m).padStart(2,'0');
+  document.getElementById('t-s').textContent=String(s).padStart(2,'0');
+}
+setInterval(updateTimer,1000);
+updateTimer();
+
+// ─── VISITOR COUNTER ────────────────────────────────────────────────────────
+var visCount=47;
+function updateVisitors(){
+  var change=Math.random()>0.5?1:-1;
+  visCount=Math.max(30,Math.min(89,visCount+change));
+  var el=document.getElementById('visitor-num');
+  if(el)el.textContent=visCount;
+}
+setInterval(updateVisitors,3500);
+
+// ─── EARNINGS CALCULATOR ────────────────────────────────────────────────────
+function calcEarnings(){
+  var o=parseInt(document.getElementById('orders-slider').value);
+  var a=parseInt(document.getElementById('aov-slider').value);
+  var m=parseInt(document.getElementById('margin-slider').value);
+  var mo=Math.round(o*a*(m/100)*30);
+  document.getElementById('orders-val').textContent=o+' orders/day';
+  document.getElementById('aov-val').textContent='$'+a;
+  document.getElementById('margin-val').textContent=m+'%';
+  document.getElementById('calc-output').textContent='$'+mo.toLocaleString();
+}
+document.getElementById('orders-slider').addEventListener('input',calcEarnings);
+document.getElementById('aov-slider').addEventListener('input',calcEarnings);
+document.getElementById('margin-slider').addEventListener('input',calcEarnings);
+
+// ─── LIVE TOAST NOTIFICATIONS ───────────────────────────────────────────────
+var toastData=[
+  {name:'Sarah M.',loc:'California',action:'just started a Shopify trial',color:'#2563eb'},
+  {name:'James T.',loc:'New York',action:'made their first Shopify sale! 🎉',color:'#16a34a'},
+  {name:'David K.',loc:'Texas',action:'just clicked the free trial link',color:'#7c3aed'},
+  {name:'Emma R.',loc:'Florida',action:'earned their first $100 on Shopify',color:'#ea580c'},
+  {name:'Mike L.',loc:'Ohio',action:'just subscribed to the newsletter',color:'#0369a1'},
+  {name:'Aisha B.',loc:'Georgia',action:'started their Shopify free trial',color:'#dc2626'},
+  {name:'Chris W.',loc:'Illinois',action:'just made a $97 sale!',color:'#16a34a'},
+];
+var toastIdx=0;
+function showToast(){
+  var d=toastData[toastIdx%toastData.length];toastIdx++;
+  var t=document.createElement('div');
+  t.className='toast';
+  t.innerHTML='<div class="toast-avatar" style="background:'+d.color+'">'+d.name[0]+d.name.split(' ')[1][0]+'</div><div><strong>'+d.name+'</strong> from '+d.loc+'<br>'+d.action+'</div>';
+  var c=document.getElementById('toast-container');
+  c.appendChild(t);
+  setTimeout(function(){t.style.opacity='0';t.style.transition='opacity 0.5s';setTimeout(function(){if(t.parentNode)t.parentNode.removeChild(t)},600)},4000);
+}
+setTimeout(function(){showToast();setInterval(showToast,8000)},3000);
+
+// ─── EXIT INTENT POPUP ──────────────────────────────────────────────────────
+var exitShown=false;
+document.addEventListener('mouseleave',function(e){
+  if(e.clientY<10&&!exitShown){
+    exitShown=true;
+    document.getElementById('exit-popup').style.display='flex';
+  }
+});
+function closeExitPopup(){document.getElementById('exit-popup').style.display='none'}
+
+// ─── MOBILE MENU ────────────────────────────────────────────────────────────
+function toggleMenu(){
+  var m=document.getElementById('mobile-menu');
+  m.style.display=m.style.display==='block'?'none':'block';
+}
+
+// ─── FAQ ACCORDION ──────────────────────────────────────────────────────────
+document.querySelectorAll('.faq-q').forEach(function(q){
+  q.addEventListener('click',function(){
+    var item=this.parentElement;
+    var wasOpen=item.classList.contains('open');
+    document.querySelectorAll('.faq-item').forEach(function(i){i.classList.remove('open')});
+    if(!wasOpen)item.classList.add('open');
+  });
+});
+
+// ─── CHATBOT ────────────────────────────────────────────────────────────────
+var chatOpen=false;
+var chatAnswers={
+  'start':'Great question! Click the yellow button and start your FREE Shopify trial — no credit card needed. It takes less than 5 minutes!',
+  'cost':'Shopify is FREE to try for 3 days! After that it\'s only $1/month for your first 3 months. Very affordable for beginners.',
+  'sell':'You can sell anything! Many beginners start with dropshipping — selling products without holding inventory. We recommend using DSers + AliExpress.',
+  'money':'Most beginners make their first sale within 24-72 hours using free social media traffic. By month 3, many earn $500-$2,000/month.',
+  'nigeria':'Yes! You can run a Shopify store from Nigeria and sell to US customers. Use Payoneer or Wise to receive your USD payments.',
+  'default':'Great question! The best way to get started is to click our free trial link. Would you like me to explain more about any specific part of Shopify?'
+};
+function toggleChat(){
+  chatOpen=!chatOpen;
+  document.getElementById('chatbot-box').style.display=chatOpen?'block':'none';
+}
+function sendChat(){
+  var inp=document.getElementById('chat-input');
+  var msg=inp.value.trim();
+  if(!msg)return;
+  var msgs=document.getElementById('chatbot-msgs');
+  var um=document.createElement('div');
+  um.className='chat-msg chat-user';um.textContent=msg;msgs.appendChild(um);
+  inp.value='';
+  var lower=msg.toLowerCase();
+  var reply=chatAnswers.default;
+  if(lower.includes('start')||lower.includes('begin')||lower.includes('how'))reply=chatAnswers.start;
+  else if(lower.includes('cost')||lower.includes('price')||lower.includes('free')||lower.includes('money')||lower.includes('pay'))reply=chatAnswers.cost;
+  else if(lower.includes('sell')||lower.includes('product'))reply=chatAnswers.sell;
+  else if(lower.includes('earn')||lower.includes('income')||lower.includes('sale'))reply=chatAnswers.money;
+  else if(lower.includes('nigeria')||lower.includes('africa')||lower.includes('country'))reply=chatAnswers.nigeria;
+  setTimeout(function(){
+    var bm=document.createElement('div');bm.className='chat-msg chat-bot';bm.textContent=reply;msgs.appendChild(bm);
+    msgs.scrollTop=msgs.scrollHeight;
+  },800);
+  msgs.scrollTop=msgs.scrollHeight;
+}
+
+// ─── QUIZ FUNNEL ────────────────────────────────────────────────────────────
+var quizStep=0;
+var quizQs=[
+  {q:'What is your main goal with Shopify?',opts:['💰 Make passive income','🚀 Build a full-time business','🎯 Sell my own products','📦 Start dropshipping']},
+  {q:'How much time can you dedicate per day?',opts:['⏱ Less than 1 hour','⏱ 1-2 hours','⏱ 3-4 hours','⏱ Full time']},
+  {q:'What is your starting budget?',opts:['💵 $0 (free only)','💵 Under $50','💵 $50-$200','💵 $200+']}
+];
+var quizResults=[
+  {t:'🏆 Dropshipping Expert',txt:'You\'re perfect for dropshipping! Start with DSers + Shopify. Sell products without inventory, using free traffic from YouTube Shorts and Reddit.'},
+  {t:'🚀 Full Business Builder',txt:'You\'re ready to build a real ecommerce brand! Start your Shopify store, pick a niche, and invest in one paid ad channel after your first 10 sales.'},
+  {t:'🎯 Own Product Seller',txt:'Perfect for selling your own products or services! Shopify\'s store builder will make your products look professional and drive serious sales.'},
+  {t:'📦 Free Traffic Affiliate',txt:'Start with the Shopify free trial and use 100% free traffic from YouTube Shorts and Reddit to drive sales — no ad budget needed at all!'}
+];
+function quizAnswer(q,a){
+  document.querySelectorAll('.quiz-opt').forEach(function(o){o.classList.remove('selected')});
+  document.querySelectorAll('.quiz-opt')[a].classList.add('selected');
+  setTimeout(function(){
+    quizStep++;
+    document.getElementById('qd'+Math.min(quizStep,2)).classList.add('done');
+    if(quizStep>=quizQs.length){
+      document.getElementById('quiz-opts').style.display='none';
+      document.getElementById('quiz-q-text').style.display='none';
+      var r=quizResults[a];
+      document.getElementById('quiz-res-title').textContent=r.t;
+      document.getElementById('quiz-res-text').textContent=r.txt;
+      document.getElementById('quiz-result').style.display='block';
+    } else {
+      var nq=quizQs[quizStep];
+      document.getElementById('quiz-q-text').textContent=nq.q;
+      var opts=document.querySelectorAll('.quiz-opt');
+      nq.opts.forEach(function(o,i){opts[i].textContent=o;opts[i].classList.remove('selected');opts[i].setAttribute('onclick','quizAnswer('+quizStep+','+i+')')});
+    }
+  },400);
+}
+
+// ─── SPIN WHEEL ─────────────────────────────────────────────────────────────
+var prizes=['Free Checklist','$10 Discount','Free Guide','Free Template','Bonus eBook','Free Course'];
+var prizeColors=['#2563eb','#16a34a','#ea580c','#7c3aed','#0369a1','#dc2626'];
+var spinDone=false;
+function drawWheel(angle){
+  var c=document.getElementById('spin-canvas');
+  if(!c)return;
+  var ctx=c.getContext('2d');
+  var n=prizes.length;var arc=2*Math.PI/n;var cx=110,cy=110,r=100;
+  ctx.clearRect(0,0,220,220);
+  for(var i=0;i<n;i++){
+    ctx.beginPath();ctx.moveTo(cx,cy);
+    ctx.arc(cx,cy,r,angle+i*arc,angle+(i+1)*arc);
+    ctx.closePath();ctx.fillStyle=prizeColors[i];ctx.fill();
+    ctx.save();ctx.translate(cx,cy);ctx.rotate(angle+(i+0.5)*arc);
+    ctx.textAlign='right';ctx.fillStyle='#fff';ctx.font='bold 11px Inter,sans-serif';
+    ctx.fillText(prizes[i],r-8,4);ctx.restore();
+  }
+  ctx.beginPath();ctx.arc(cx,cy,14,0,2*Math.PI);ctx.fillStyle='#fff';ctx.fill();
+  ctx.fillStyle='#0f1f3d';ctx.font='bold 10px Inter,sans-serif';ctx.textAlign='center';ctx.fillText('GO',cx,cy+3.5);
+  ctx.beginPath();ctx.moveTo(cx+r,cy);ctx.lineTo(cx+r+16,cy-8);ctx.lineTo(cx+r+16,cy+8);ctx.closePath();ctx.fillStyle='#fbbf24';ctx.fill();
+}
+drawWheel(0);
+var spinAngle=0;
+function spinWheel(){
+  if(spinDone)return;spinDone=true;
+  document.getElementById('spin-btn').disabled=true;document.getElementById('spin-btn').textContent='Spinning...';
+  var spins=5+Math.random()*5;var totalAngle=spins*2*Math.PI;var dur=3000;var start=null;
+  function step(ts){
+    if(!start)start=ts;
+    var prog=Math.min((ts-start)/dur,1);
+    var ease=1-Math.pow(1-prog,3);
+    spinAngle=totalAngle*ease;
+    drawWheel(spinAngle);
+    if(prog<1){requestAnimationFrame(step);}
+    else{
+      var n=prizes.length;var arc=2*Math.PI/n;
+      var finalAngle=((spinAngle%(2*Math.PI))+2*Math.PI)%(2*Math.PI);
+      var idx=Math.floor(((2*Math.PI-finalAngle)%(2*Math.PI))/arc)%n;
+      var res=document.getElementById('spin-result');
+      res.style.display='block';
+      res.innerHTML='🎉 You won: <strong>'+prizes[idx]+'</strong>!<br><small>Start your free trial to claim your prize.</small>';
+    }
+  }
+  requestAnimationFrame(step);
+}
+
+// ─── COOKIE CONSENT ─────────────────────────────────────────────────────────
+function acceptCookies(){document.getElementById('cookie-bar').style.display='none';document.getElementById('sticky-mobile').style.bottom='0'}
+function declineCookies(){document.getElementById('cookie-bar').style.display='none';document.getElementById('sticky-mobile').style.bottom='0'}
+
+// ─── PUSH NOTIFICATIONS ─────────────────────────────────────────────────────
+function requestPush(){
+  if('Notification' in window){
+    Notification.requestPermission().then(function(p){
+      document.getElementById('push-success').style.display='block';
+    });
+  } else {
+    document.getElementById('push-success').style.display='block';
+  }
+}
+
+// ─── WEB3FORMS CONFIG ───────────────────────────────────────────────────────
+// PASTE YOUR WEB3FORMS KEY HERE (get it free at web3forms.com)
+var W3F_KEY = 'e1490cc8-c4e7-400d-895f-eeb5413e2c83';
+// Example: 'a1b2c3d4-e5f6-7890-abcd-ef1234567890'
+
+// ─── CHAR COUNTER ───────────────────────────────────────────────────────────
+function updateCharCount(el){
+  var l=el.value.length;
+  var c=document.getElementById('char-count');
+  c.textContent=l+' / 500';
+  c.style.color=l>500?'#dc2626':'#94a3b8';
+}
+
+// ─── SHARED WEB3FORMS SENDER ─────────────────────────────────────────────────
+function sendToWeb3Forms(payload, onSuccess, onError) {
+  payload.access_key = W3F_KEY;
+  payload.from_name  = 'SamStores49 Website';
+
+  // Demo mode if key not yet replaced
+  if(W3F_KEY === 'YOUR_WEB3FORMS_ACCESS_KEY'){
+    setTimeout(onSuccess, 1200);
+    return;
+  }
+
+  fetch('https://api.web3forms.com/submit', {
+    method: 'POST',
+    headers: {'Content-Type':'application/json','Accept':'application/json'},
+    body: JSON.stringify(payload)
+  })
+  .then(function(res){ return res.json(); })
+  .then(function(data){
+    if(data.success){ onSuccess(); }
+    else { onError(data.message||'Something went wrong. Please try again.'); }
+  })
+  .catch(function(){ onError('Network error. Check your connection and try again.'); });
+}
+
+// ─── EMAIL SUBSCRIBER FORM ───────────────────────────────────────────────────
+function handleSubscribe(){
+  var n       = document.getElementById('sub-name').value.trim();
+  var e       = document.getElementById('sub-email').value.trim();
+  var interest= document.getElementById('sub-interest').value;
+  var btn     = document.querySelector('[onclick="handleSubscribe()"]');
+
+  if(!n){ alert('Please enter your first name.'); return; }
+  if(!e||!e.includes('@')){ alert('Please enter a valid email address.'); return; }
+
+  btn.textContent = '⏳ Subscribing...';
+  btn.disabled    = true;
+
+  sendToWeb3Forms(
+    {
+      subject : '🔥 New SamStores49 Subscriber: ' + n,
+      name    : n,
+      email   : e,
+      interest: interest || 'Not specified',
+      message : '✅ New subscriber joined SamStores49!\n\nName: '+n+'\nEmail: '+e+'\nInterest: '+(interest||'Not specified'),
+      replyto : e,
+    },
+    function(){
+      // Success
+      var el = document.getElementById('sub-success');
+      el.innerHTML = '✅ Welcome <strong>'+n+'</strong>! You\'re now subscribed to SamStores49. Check <strong>samstores49@gmail.com</strong> — a notification just landed in your inbox!';
+      el.style.display = 'block';
+      el.scrollIntoView({behavior:'smooth', block:'center'});
+      document.getElementById('sub-name').value    = '';
+      document.getElementById('sub-email').value   = '';
+      document.getElementById('sub-interest').value= '';
+      btn.textContent = '🚀 Subscribe — It\'s Free';
+      btn.disabled    = false;
+    },
+    function(msg){
+      alert('Error: ' + msg);
+      btn.textContent = '🚀 Subscribe — It\'s Free';
+      btn.disabled    = false;
+    }
+  );
+}
+
+// ─── CONTACT FORM ────────────────────────────────────────────────────────────
+function handleContact(){
+  var n   = document.getElementById('ct-name').value.trim();
+  var e   = document.getElementById('ct-email').value.trim();
+  var s   = document.getElementById('ct-subject').value;
+  var m   = document.getElementById('ct-message').value.trim();
+  var btn = document.querySelector('[onclick="handleContact()"]');
+
+  if(!n){ alert('Please enter your full name.'); return; }
+  if(!e||!e.includes('@')){ alert('Please enter a valid email address.'); return; }
+  if(!s){ alert('Please select a subject.'); return; }
+  if(m.length<10){ alert('Please write a message of at least 10 characters.'); return; }
+
+  btn.textContent = '⏳ Sending...';
+  btn.disabled    = true;
+
+  sendToWeb3Forms(
+    {
+      subject : '💬 SamStores49 Contact: ' + s,
+      name    : n,
+      email   : e,
+      topic   : s,
+      message : m,
+      replyto : e,
+    },
+    function(){
+      // Success
+      var el = document.getElementById('ct-success');
+      el.innerHTML = '✅ Thanks <strong>'+n+'</strong>! Your message is on its way to <strong>samstores49@gmail.com</strong>. Expect a reply within 24 hours!';
+      el.style.display = 'block';
+      el.scrollIntoView({behavior:'smooth', block:'center'});
+      document.getElementById('ct-name').value    = '';
+      document.getElementById('ct-email').value   = '';
+      document.getElementById('ct-subject').value = '';
+      document.getElementById('ct-message').value = '';
+      document.getElementById('char-count').textContent = '0 / 500';
+      btn.textContent = '💬 Send Message';
+      btn.disabled    = false;
+    },
+    function(msg){
+      alert('Error: ' + msg);
+      btn.textContent = '💬 Send Message';
+      btn.disabled    = false;
+    }
+  );
+}
+</script>
+</body>
+</html>
